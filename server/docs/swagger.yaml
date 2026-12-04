@@ -1,0 +1,11 @@
+basePath: /api
+info:
+  contact: {}
+  description: API to handle events
+  title: Komma API
+  version: "0.1"
+paths: {}
+schemes:
+- http
+- https
+swagger: "2.0"
